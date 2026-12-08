@@ -13,6 +13,7 @@ pubdate: 'December 7, 2026'
 date: 2026-12-07
 author: Abhi Nemani
 img: workforce-cliff-header.png
+card_img: workforce-cliff-card.png
 ---
 In 2024, 64% of the city finance officers [surveyed by the National League of Cities](https://www.nlc.org/resource/city-fiscal-conditions-2026/) said they were better able to meet their cities' fiscal needs than the year before. This year, 47% did.
 
