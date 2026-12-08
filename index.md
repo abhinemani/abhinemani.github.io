@@ -222,8 +222,9 @@ img: main-social.jpg
 			<div class="post-items-list posts-two-columns">
 				{% for post in site.tags.Featured reversed limit: 4 %}
 				<a href="{{post.url}}" class="post-item">
-					{% if post.img  %}
-					<img loading="lazy" src="{{ site.url}}/img/{{post.img}}" alt="" class="post-bg-img">
+					{% assign card_img = post.card_img | default: post.img %}
+					{% if card_img  %}
+					<img loading="lazy" src="{{ site.url}}/img/{{card_img}}" alt="" class="post-bg-img">
 					{% else %}
 					<img loading="lazy" src="{{ site.url}}/img/placeholder.jpg" alt="" class="post-bg-img">
 					{% endif  %}
