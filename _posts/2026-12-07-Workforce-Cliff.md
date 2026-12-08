@@ -1,5 +1,5 @@
 ---
-published: false
+published: true
 layout: single
 title: "Public Finance in 2027: Fewer Dollars, Fewer People"
 subhead: For years, local governments struggled to recruit talent. Increasingly, the question is whether they can afford them.
